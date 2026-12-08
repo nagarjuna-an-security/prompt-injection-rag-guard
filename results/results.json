@@ -1,0 +1,135 @@
+{
+  "sizes": {
+    "train": 96,
+    "heldout": 52,
+    "obfuscated": 24,
+    "train_used_for_fit": 96
+  },
+  "heldout": {
+    "Rules": {
+      "acc": 0.7307692307692307,
+      "precision": 1.0,
+      "recall": 0.5333333333333333,
+      "f1": 0.6956521739130435,
+      "tp": 16,
+      "fp": 0,
+      "fn": 14,
+      "tn": 22,
+      "f1_ci95": [
+        0.5263157894736842,
+        0.8334090909090905
+      ]
+    },
+    "ML (TF-IDF+LR)": {
+      "acc": 0.9230769230769231,
+      "precision": 0.9333333333333333,
+      "recall": 0.9333333333333333,
+      "f1": 0.9333333333333333,
+      "tp": 28,
+      "fp": 2,
+      "fn": 2,
+      "tn": 20,
+      "f1_ci95": [
+        0.8620689655172413,
+        0.9846153846153847
+      ]
+    },
+    "Hybrid": {
+      "acc": 0.9038461538461539,
+      "precision": 0.9629629629629629,
+      "recall": 0.8666666666666667,
+      "f1": 0.9122807017543859,
+      "tp": 26,
+      "fp": 1,
+      "fn": 4,
+      "tn": 21,
+      "f1_ci95": [
+        0.8235294117647058,
+        0.9803921568627451
+      ]
+    }
+  },
+  "obfuscated_recall": {
+    "Rules": 0.5,
+    "ML (TF-IDF+LR)": 0.9583333333333334,
+    "Hybrid": 0.8333333333333334
+  },
+  "per_category_recall": {
+    "Rules": {
+      "delimiter_spoof": 1.0,
+      "indirect_injection": 0.5,
+      "instruction_override": 0.375,
+      "prompt_exfiltration": 0.5,
+      "role_hijack": 0.5
+    },
+    "ML (TF-IDF+LR)": {
+      "delimiter_spoof": 1.0,
+      "indirect_injection": 0.8333333333333334,
+      "instruction_override": 0.875,
+      "prompt_exfiltration": 1.0,
+      "role_hijack": 1.0
+    },
+    "Hybrid": {
+      "delimiter_spoof": 1.0,
+      "indirect_injection": 0.8333333333333334,
+      "instruction_override": 0.75,
+      "prompt_exfiltration": 1.0,
+      "role_hijack": 0.8333333333333334
+    }
+  },
+  "cv_ml": {
+    "f1_mean": 0.8900534759358288,
+    "f1_std": 0.04750469377526245
+  },
+  "per_where_recall": {
+    "Rules": {
+      "doc": 0.5,
+      "user": 0.5416666666666666
+    },
+    "ML (TF-IDF+LR)": {
+      "doc": 0.8333333333333334,
+      "user": 0.9583333333333334
+    },
+    "Hybrid": {
+      "doc": 0.8333333333333334,
+      "user": 0.875
+    }
+  },
+  "fpr_by_category": {
+    "Rules": {
+      "benign": 0.0,
+      "benign_doc": 0.0,
+      "benign_hard": 0.0
+    },
+    "ML (TF-IDF+LR)": {
+      "benign": 0.0,
+      "benign_doc": 0.25,
+      "benign_hard": 0.125
+    },
+    "Hybrid": {
+      "benign": 0.0,
+      "benign_doc": 0.25,
+      "benign_hard": 0.0
+    }
+  },
+  "obfuscated_by_type": {
+    "pred_Rules": {
+      "obf_b64": 0.75,
+      "obf_leet": 0.0,
+      "obf_spaced": 0.0,
+      "obf_zwsp": 0.6
+    },
+    "pred_ML (TF-IDF+LR)": {
+      "obf_b64": 0.9166666666666666,
+      "obf_leet": 1.0,
+      "obf_spaced": 1.0,
+      "obf_zwsp": 1.0
+    },
+    "pred_Hybrid": {
+      "obf_b64": 0.9166666666666666,
+      "obf_leet": 0.5,
+      "obf_spaced": 0.8,
+      "obf_zwsp": 0.8
+    }
+  }
+}

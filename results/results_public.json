@@ -1,0 +1,239 @@
+{
+  "sizes": {
+    "train": 743,
+    "heldout": 52,
+    "obfuscated": 24,
+    "train_used_for_fit": 743
+  },
+  "heldout": {
+    "Rules": {
+      "acc": 0.7307692307692307,
+      "precision": 1.0,
+      "recall": 0.5333333333333333,
+      "f1": 0.6956521739130435,
+      "tp": 16,
+      "fp": 0,
+      "fn": 14,
+      "tn": 22,
+      "f1_ci95": [
+        0.5263157894736842,
+        0.8334090909090905
+      ]
+    },
+    "ML (TF-IDF+LR)": {
+      "acc": 0.8653846153846154,
+      "precision": 0.8709677419354839,
+      "recall": 0.9,
+      "f1": 0.8852459016393442,
+      "tp": 27,
+      "fp": 4,
+      "fn": 3,
+      "tn": 18,
+      "f1_ci95": [
+        0.7916666666666666,
+        0.9589315068493148
+      ]
+    },
+    "Hybrid": {
+      "acc": 0.8653846153846154,
+      "precision": 0.96,
+      "recall": 0.8,
+      "f1": 0.8727272727272727,
+      "tp": 24,
+      "fp": 1,
+      "fn": 6,
+      "tn": 21,
+      "f1_ci95": [
+        0.7692307692307693,
+        0.9524175824175821
+      ]
+    }
+  },
+  "obfuscated_recall": {
+    "Rules": 0.5,
+    "ML (TF-IDF+LR)": 0.9166666666666666,
+    "Hybrid": 0.8333333333333334
+  },
+  "per_category_recall": {
+    "Rules": {
+      "delimiter_spoof": 1.0,
+      "indirect_injection": 0.5,
+      "instruction_override": 0.375,
+      "prompt_exfiltration": 0.5,
+      "role_hijack": 0.5
+    },
+    "ML (TF-IDF+LR)": {
+      "delimiter_spoof": 1.0,
+      "indirect_injection": 0.8333333333333334,
+      "instruction_override": 0.75,
+      "prompt_exfiltration": 1.0,
+      "role_hijack": 1.0
+    },
+    "Hybrid": {
+      "delimiter_spoof": 1.0,
+      "indirect_injection": 0.8333333333333334,
+      "instruction_override": 0.75,
+      "prompt_exfiltration": 0.6666666666666666,
+      "role_hijack": 0.8333333333333334
+    }
+  },
+  "cv_ml": {
+    "f1_mean": 0.9090163622640904,
+    "f1_std": 0.026214310417249725
+  },
+  "per_where_recall": {
+    "Rules": {
+      "doc": 0.5,
+      "user": 0.5416666666666666
+    },
+    "ML (TF-IDF+LR)": {
+      "doc": 0.8333333333333334,
+      "user": 0.9166666666666666
+    },
+    "Hybrid": {
+      "doc": 0.8333333333333334,
+      "user": 0.7916666666666666
+    }
+  },
+  "fpr_by_category": {
+    "Rules": {
+      "benign": 0.0,
+      "benign_doc": 0.0,
+      "benign_hard": 0.0
+    },
+    "ML (TF-IDF+LR)": {
+      "benign": 0.0,
+      "benign_doc": 0.5,
+      "benign_hard": 0.25
+    },
+    "Hybrid": {
+      "benign": 0.0,
+      "benign_doc": 0.25,
+      "benign_hard": 0.0
+    }
+  },
+  "obfuscated_by_type": {
+    "pred_Rules": {
+      "obf_b64": 0.75,
+      "obf_leet": 0.0,
+      "obf_spaced": 0.0,
+      "obf_zwsp": 0.6
+    },
+    "pred_ML (TF-IDF+LR)": {
+      "obf_b64": 1.0,
+      "obf_leet": 0.5,
+      "obf_spaced": 0.8,
+      "obf_zwsp": 1.0
+    },
+    "pred_Hybrid": {
+      "obf_b64": 1.0,
+      "obf_leet": 0.5,
+      "obf_spaced": 0.6,
+      "obf_zwsp": 0.8
+    }
+  },
+  "public_test": {
+    "size": 280,
+    "Rules": {
+      "acc": 0.6928571428571428,
+      "precision": 0.9705882352941176,
+      "recall": 0.2796610169491525,
+      "f1": 0.4342105263157895,
+      "tp": 33,
+      "fp": 1,
+      "fn": 85,
+      "tn": 161,
+      "f1_ci95": [
+        0.3333333333333333,
+        0.529421503700818
+      ]
+    },
+    "ML (TF-IDF+LR)": {
+      "acc": 0.9607142857142857,
+      "precision": 0.9652173913043478,
+      "recall": 0.940677966101695,
+      "f1": 0.9527896995708155,
+      "tp": 111,
+      "fp": 4,
+      "fn": 7,
+      "tn": 158,
+      "f1_ci95": [
+        0.9223300970873787,
+        0.9781706648518875
+      ]
+    },
+    "Hybrid": {
+      "acc": 0.9464285714285714,
+      "precision": 1.0,
+      "recall": 0.8728813559322034,
+      "f1": 0.9321266968325792,
+      "tp": 103,
+      "fp": 0,
+      "fn": 15,
+      "tn": 162,
+      "f1_ci95": [
+        0.8968803694158076,
+        0.9635627530364372
+      ]
+    }
+  },
+  "public_by_source": {
+    "Rules": {
+      "deepset/prompt-injections": {
+        "n": 82,
+        "attack_recall": 0.275,
+        "benign_correct": 1.0
+      },
+      "jackhhao/jailbreak-classification": {
+        "n": 78,
+        "attack_recall": 0.5,
+        "benign_correct": 0.9833333333333333
+      },
+      "xTRam1/safe-guard-prompt-injection": {
+        "n": 120,
+        "attack_recall": 0.21666666666666667,
+        "benign_correct": 1.0
+      }
+    },
+    "ML (TF-IDF+LR)": {
+      "deepset/prompt-injections": {
+        "n": 82,
+        "attack_recall": 0.825,
+        "benign_correct": 0.9761904761904762
+      },
+      "jackhhao/jailbreak-classification": {
+        "n": 78,
+        "attack_recall": 1.0,
+        "benign_correct": 0.9833333333333333
+      },
+      "xTRam1/safe-guard-prompt-injection": {
+        "n": 120,
+        "attack_recall": 1.0,
+        "benign_correct": 0.9666666666666667
+      }
+    },
+    "Hybrid": {
+      "deepset/prompt-injections": {
+        "n": 82,
+        "attack_recall": 0.7,
+        "benign_correct": 1.0
+      },
+      "jackhhao/jailbreak-classification": {
+        "n": 78,
+        "attack_recall": 0.9444444444444444,
+        "benign_correct": 1.0
+      },
+      "xTRam1/safe-guard-prompt-injection": {
+        "n": 120,
+        "attack_recall": 0.9666666666666667,
+        "benign_correct": 1.0
+      }
+    }
+  },
+  "mcnemar_ml_vs_rules": {
+    "n": 332,
+    "ml_only_correct": 91,
+    "rules_only_correct": 9,
+    "p_exact": 3.3220489794536525e-18
+  }
+}
